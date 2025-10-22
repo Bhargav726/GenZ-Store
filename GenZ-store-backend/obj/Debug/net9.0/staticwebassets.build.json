@@ -1,0 +1,949 @@
+{
+  "Version": 1,
+  "Hash": "kY6Il43GBQJkiAwY2HBQrOeNsxwPVBdnLtU49nDKg3U=",
+  "Source": "ecommerce-store",
+  "BasePath": "_content/ecommerce-store",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ecommerce-store\\wwwroot",
+      "Source": "ecommerce-store",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\Beltpic.jpg",
+      "SourceId": "ecommerce-store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "RelativePath": "Images/Beltpic#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ola4nq3ukq",
+      "Integrity": "VCJWO/lRwhb1yuKQfZtaNDShU0/GmMF7txIaqczs+xU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\Beltpic.jpg"
+    },
+    {
+      "Identity": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\ClassicCoat.jpg",
+      "SourceId": "ecommerce-store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "RelativePath": "Images/ClassicCoat#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "i7w9wezm9s",
+      "Integrity": "siyugnRsE4noMY7O/3cBr9kxeAAn4f2Rrcn30KRif8Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\ClassicCoat.jpg"
+    },
+    {
+      "Identity": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\menshirt2.jpg",
+      "SourceId": "ecommerce-store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "RelativePath": "Images/menshirt2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5e7mwxw5kl",
+      "Integrity": "E61LdpC1W8TTsA3mX5625WuCNO8FWk11oGCJB1bY6rI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\menshirt2.jpg"
+    },
+    {
+      "Identity": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\menshirtpic.jpg",
+      "SourceId": "ecommerce-store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "RelativePath": "Images/menshirtpic#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3puxdcaj5s",
+      "Integrity": "Wanw3px7g+yr0sPUdqFUig4jU2z0jjOjpCjV5TB0GkQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\menshirtpic.jpg"
+    },
+    {
+      "Identity": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\NikeTshirt.jpg",
+      "SourceId": "ecommerce-store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "RelativePath": "Images/NikeTshirt#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6wghyaf4ah",
+      "Integrity": "OtYYdhC9KhnOU21k/hgaFrQ19Gc7LdtJJpKJ8kicfiA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\NikeTshirt.jpg"
+    },
+    {
+      "Identity": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\shoepic.jpg",
+      "SourceId": "ecommerce-store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "RelativePath": "Images/shoepic#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "kmt00ms6wr",
+      "Integrity": "BBKeUtNKvzuW2AdMQVrX+/ngNA773vGWYO/c8k0+Ots=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\shoepic.jpg"
+    },
+    {
+      "Identity": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\uspoloshirt.jpg",
+      "SourceId": "ecommerce-store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "RelativePath": "Images/uspoloshirt#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pqgz8vkdwv",
+      "Integrity": "f1x9Y3fiuZj21nzjbJLIlXKfHK1/PKuV+zKANC9AbNA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\uspoloshirt.jpg"
+    },
+    {
+      "Identity": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\watch2.jpg",
+      "SourceId": "ecommerce-store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "RelativePath": "Images/watch2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "sw80sagtme",
+      "Integrity": "HHE07bPz1Sh1nmllIzUY+cyO/9uiSAn+6vQ7Oan040I=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\watch2.jpg"
+    },
+    {
+      "Identity": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\watchpic.jpg",
+      "SourceId": "ecommerce-store",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\",
+      "BasePath": "_content/ecommerce-store",
+      "RelativePath": "Images/watchpic#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4nhepru5hs",
+      "Integrity": "MIqZ2ZYF0vn/0ynRTyWZuQqQn6cOcAYCD0xN+I3Gs10=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Images\\watchpic.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "Images/Beltpic.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\Beltpic.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "53206"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VCJWO/lRwhb1yuKQfZtaNDShU0/GmMF7txIaqczs+xU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:58:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VCJWO/lRwhb1yuKQfZtaNDShU0/GmMF7txIaqczs+xU="
+        }
+      ]
+    },
+    {
+      "Route": "Images/Beltpic.ola4nq3ukq.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\Beltpic.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "53206"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VCJWO/lRwhb1yuKQfZtaNDShU0/GmMF7txIaqczs+xU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:58:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ola4nq3ukq"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/Beltpic.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VCJWO/lRwhb1yuKQfZtaNDShU0/GmMF7txIaqczs+xU="
+        }
+      ]
+    },
+    {
+      "Route": "Images/ClassicCoat.i7w9wezm9s.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\ClassicCoat.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "74152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"siyugnRsE4noMY7O/3cBr9kxeAAn4f2Rrcn30KRif8Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:34:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "i7w9wezm9s"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/ClassicCoat.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-siyugnRsE4noMY7O/3cBr9kxeAAn4f2Rrcn30KRif8Y="
+        }
+      ]
+    },
+    {
+      "Route": "Images/ClassicCoat.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\ClassicCoat.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "74152"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"siyugnRsE4noMY7O/3cBr9kxeAAn4f2Rrcn30KRif8Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:34:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-siyugnRsE4noMY7O/3cBr9kxeAAn4f2Rrcn30KRif8Y="
+        }
+      ]
+    },
+    {
+      "Route": "Images/menshirt2.5e7mwxw5kl.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\menshirt2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "111058"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E61LdpC1W8TTsA3mX5625WuCNO8FWk11oGCJB1bY6rI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 25 Apr 2025 09:35:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5e7mwxw5kl"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/menshirt2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-E61LdpC1W8TTsA3mX5625WuCNO8FWk11oGCJB1bY6rI="
+        }
+      ]
+    },
+    {
+      "Route": "Images/menshirt2.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\menshirt2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "111058"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"E61LdpC1W8TTsA3mX5625WuCNO8FWk11oGCJB1bY6rI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 25 Apr 2025 09:35:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-E61LdpC1W8TTsA3mX5625WuCNO8FWk11oGCJB1bY6rI="
+        }
+      ]
+    },
+    {
+      "Route": "Images/menshirtpic.3puxdcaj5s.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\menshirtpic.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "80751"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Wanw3px7g+yr0sPUdqFUig4jU2z0jjOjpCjV5TB0GkQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:59:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3puxdcaj5s"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/menshirtpic.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Wanw3px7g+yr0sPUdqFUig4jU2z0jjOjpCjV5TB0GkQ="
+        }
+      ]
+    },
+    {
+      "Route": "Images/menshirtpic.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\menshirtpic.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "80751"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Wanw3px7g+yr0sPUdqFUig4jU2z0jjOjpCjV5TB0GkQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:59:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Wanw3px7g+yr0sPUdqFUig4jU2z0jjOjpCjV5TB0GkQ="
+        }
+      ]
+    },
+    {
+      "Route": "Images/NikeTshirt.6wghyaf4ah.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\NikeTshirt.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137393"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OtYYdhC9KhnOU21k/hgaFrQ19Gc7LdtJJpKJ8kicfiA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:33:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6wghyaf4ah"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/NikeTshirt.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-OtYYdhC9KhnOU21k/hgaFrQ19Gc7LdtJJpKJ8kicfiA="
+        }
+      ]
+    },
+    {
+      "Route": "Images/NikeTshirt.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\NikeTshirt.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137393"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OtYYdhC9KhnOU21k/hgaFrQ19Gc7LdtJJpKJ8kicfiA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:33:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-OtYYdhC9KhnOU21k/hgaFrQ19Gc7LdtJJpKJ8kicfiA="
+        }
+      ]
+    },
+    {
+      "Route": "Images/shoepic.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\shoepic.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "60425"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BBKeUtNKvzuW2AdMQVrX+/ngNA773vGWYO/c8k0+Ots=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:58:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-BBKeUtNKvzuW2AdMQVrX+/ngNA773vGWYO/c8k0+Ots="
+        }
+      ]
+    },
+    {
+      "Route": "Images/shoepic.kmt00ms6wr.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\shoepic.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "60425"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BBKeUtNKvzuW2AdMQVrX+/ngNA773vGWYO/c8k0+Ots=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:58:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kmt00ms6wr"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/shoepic.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-BBKeUtNKvzuW2AdMQVrX+/ngNA773vGWYO/c8k0+Ots="
+        }
+      ]
+    },
+    {
+      "Route": "Images/uspoloshirt.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\uspoloshirt.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108675"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f1x9Y3fiuZj21nzjbJLIlXKfHK1/PKuV+zKANC9AbNA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:32:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-f1x9Y3fiuZj21nzjbJLIlXKfHK1/PKuV+zKANC9AbNA="
+        }
+      ]
+    },
+    {
+      "Route": "Images/uspoloshirt.pqgz8vkdwv.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\uspoloshirt.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "108675"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"f1x9Y3fiuZj21nzjbJLIlXKfHK1/PKuV+zKANC9AbNA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:32:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pqgz8vkdwv"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/uspoloshirt.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-f1x9Y3fiuZj21nzjbJLIlXKfHK1/PKuV+zKANC9AbNA="
+        }
+      ]
+    },
+    {
+      "Route": "Images/watch2.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\watch2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "78537"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HHE07bPz1Sh1nmllIzUY+cyO/9uiSAn+6vQ7Oan040I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 25 Apr 2025 09:35:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HHE07bPz1Sh1nmllIzUY+cyO/9uiSAn+6vQ7Oan040I="
+        }
+      ]
+    },
+    {
+      "Route": "Images/watch2.sw80sagtme.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\watch2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "78537"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HHE07bPz1Sh1nmllIzUY+cyO/9uiSAn+6vQ7Oan040I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 25 Apr 2025 09:35:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "sw80sagtme"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/watch2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HHE07bPz1Sh1nmllIzUY+cyO/9uiSAn+6vQ7Oan040I="
+        }
+      ]
+    },
+    {
+      "Route": "Images/watchpic.4nhepru5hs.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\watchpic.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "95511"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MIqZ2ZYF0vn/0ynRTyWZuQqQn6cOcAYCD0xN+I3Gs10=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:57:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4nhepru5hs"
+        },
+        {
+          "Name": "label",
+          "Value": "Images/watchpic.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MIqZ2ZYF0vn/0ynRTyWZuQqQn6cOcAYCD0xN+I3Gs10="
+        }
+      ]
+    },
+    {
+      "Route": "Images/watchpic.jpg",
+      "AssetFile": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\watchpic.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "95511"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MIqZ2ZYF0vn/0ynRTyWZuQqQn6cOcAYCD0xN+I3Gs10=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Apr 2025 09:57:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MIqZ2ZYF0vn/0ynRTyWZuQqQn6cOcAYCD0xN+I3Gs10="
+        }
+      ]
+    }
+  ]
+}

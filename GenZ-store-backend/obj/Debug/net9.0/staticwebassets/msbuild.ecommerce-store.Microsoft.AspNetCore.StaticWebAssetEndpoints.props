@@ -1,0 +1,112 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/Beltpic.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\Beltpic.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-VCJWO/lRwhb1yuKQfZtaNDShU0/GmMF7txIaqczs\u002BxU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"53206"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022VCJWO/lRwhb1yuKQfZtaNDShU0/GmMF7txIaqczs\u002BxU=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:58:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/Beltpic.ola4nq3ukq.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\Beltpic.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ola4nq3ukq"},{"Name":"integrity","Value":"sha256-VCJWO/lRwhb1yuKQfZtaNDShU0/GmMF7txIaqczs\u002BxU="},{"Name":"label","Value":"_content/ecommerce-store/Images/Beltpic.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"53206"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022VCJWO/lRwhb1yuKQfZtaNDShU0/GmMF7txIaqczs\u002BxU=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:58:20 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/ClassicCoat.i7w9wezm9s.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\ClassicCoat.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"i7w9wezm9s"},{"Name":"integrity","Value":"sha256-siyugnRsE4noMY7O/3cBr9kxeAAn4f2Rrcn30KRif8Y="},{"Name":"label","Value":"_content/ecommerce-store/Images/ClassicCoat.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"74152"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022siyugnRsE4noMY7O/3cBr9kxeAAn4f2Rrcn30KRif8Y=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:34:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/ClassicCoat.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\ClassicCoat.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-siyugnRsE4noMY7O/3cBr9kxeAAn4f2Rrcn30KRif8Y="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"74152"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022siyugnRsE4noMY7O/3cBr9kxeAAn4f2Rrcn30KRif8Y=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:34:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/menshirt2.5e7mwxw5kl.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\menshirt2.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5e7mwxw5kl"},{"Name":"integrity","Value":"sha256-E61LdpC1W8TTsA3mX5625WuCNO8FWk11oGCJB1bY6rI="},{"Name":"label","Value":"_content/ecommerce-store/Images/menshirt2.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"111058"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022E61LdpC1W8TTsA3mX5625WuCNO8FWk11oGCJB1bY6rI=\u0022"},{"Name":"Last-Modified","Value":"Fri, 25 Apr 2025 09:35:00 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/menshirt2.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\menshirt2.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-E61LdpC1W8TTsA3mX5625WuCNO8FWk11oGCJB1bY6rI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"111058"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022E61LdpC1W8TTsA3mX5625WuCNO8FWk11oGCJB1bY6rI=\u0022"},{"Name":"Last-Modified","Value":"Fri, 25 Apr 2025 09:35:00 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/menshirtpic.3puxdcaj5s.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\menshirtpic.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3puxdcaj5s"},{"Name":"integrity","Value":"sha256-Wanw3px7g\u002Byr0sPUdqFUig4jU2z0jjOjpCjV5TB0GkQ="},{"Name":"label","Value":"_content/ecommerce-store/Images/menshirtpic.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"80751"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Wanw3px7g\u002Byr0sPUdqFUig4jU2z0jjOjpCjV5TB0GkQ=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:59:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/menshirtpic.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\menshirtpic.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Wanw3px7g\u002Byr0sPUdqFUig4jU2z0jjOjpCjV5TB0GkQ="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"80751"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Wanw3px7g\u002Byr0sPUdqFUig4jU2z0jjOjpCjV5TB0GkQ=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:59:28 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/NikeTshirt.6wghyaf4ah.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\NikeTshirt.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"6wghyaf4ah"},{"Name":"integrity","Value":"sha256-OtYYdhC9KhnOU21k/hgaFrQ19Gc7LdtJJpKJ8kicfiA="},{"Name":"label","Value":"_content/ecommerce-store/Images/NikeTshirt.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"137393"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022OtYYdhC9KhnOU21k/hgaFrQ19Gc7LdtJJpKJ8kicfiA=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:33:58 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/NikeTshirt.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\NikeTshirt.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-OtYYdhC9KhnOU21k/hgaFrQ19Gc7LdtJJpKJ8kicfiA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"137393"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022OtYYdhC9KhnOU21k/hgaFrQ19Gc7LdtJJpKJ8kicfiA=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:33:58 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/shoepic.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\shoepic.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-BBKeUtNKvzuW2AdMQVrX\u002B/ngNA773vGWYO/c8k0\u002BOts="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"60425"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022BBKeUtNKvzuW2AdMQVrX\u002B/ngNA773vGWYO/c8k0\u002BOts=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:58:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/shoepic.kmt00ms6wr.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\shoepic.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kmt00ms6wr"},{"Name":"integrity","Value":"sha256-BBKeUtNKvzuW2AdMQVrX\u002B/ngNA773vGWYO/c8k0\u002BOts="},{"Name":"label","Value":"_content/ecommerce-store/Images/shoepic.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"60425"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022BBKeUtNKvzuW2AdMQVrX\u002B/ngNA773vGWYO/c8k0\u002BOts=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:58:37 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/uspoloshirt.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\uspoloshirt.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-f1x9Y3fiuZj21nzjbJLIlXKfHK1/PKuV\u002BzKANC9AbNA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"108675"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022f1x9Y3fiuZj21nzjbJLIlXKfHK1/PKuV\u002BzKANC9AbNA=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:32:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/uspoloshirt.pqgz8vkdwv.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\uspoloshirt.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"pqgz8vkdwv"},{"Name":"integrity","Value":"sha256-f1x9Y3fiuZj21nzjbJLIlXKfHK1/PKuV\u002BzKANC9AbNA="},{"Name":"label","Value":"_content/ecommerce-store/Images/uspoloshirt.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"108675"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022f1x9Y3fiuZj21nzjbJLIlXKfHK1/PKuV\u002BzKANC9AbNA=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:32:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/watch2.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\watch2.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-HHE07bPz1Sh1nmllIzUY\u002BcyO/9uiSAn\u002B6vQ7Oan040I="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"78537"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022HHE07bPz1Sh1nmllIzUY\u002BcyO/9uiSAn\u002B6vQ7Oan040I=\u0022"},{"Name":"Last-Modified","Value":"Fri, 25 Apr 2025 09:35:32 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/watch2.sw80sagtme.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\watch2.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"sw80sagtme"},{"Name":"integrity","Value":"sha256-HHE07bPz1Sh1nmllIzUY\u002BcyO/9uiSAn\u002B6vQ7Oan040I="},{"Name":"label","Value":"_content/ecommerce-store/Images/watch2.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"78537"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022HHE07bPz1Sh1nmllIzUY\u002BcyO/9uiSAn\u002B6vQ7Oan040I=\u0022"},{"Name":"Last-Modified","Value":"Fri, 25 Apr 2025 09:35:32 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/watchpic.4nhepru5hs.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\watchpic.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"4nhepru5hs"},{"Name":"integrity","Value":"sha256-MIqZ2ZYF0vn/0ynRTyWZuQqQn6cOcAYCD0xN\u002BI3Gs10="},{"Name":"label","Value":"_content/ecommerce-store/Images/watchpic.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"95511"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022MIqZ2ZYF0vn/0ynRTyWZuQqQn6cOcAYCD0xN\u002BI3Gs10=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:57:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ecommerce-store/Images/watchpic.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\Images\watchpic.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-MIqZ2ZYF0vn/0ynRTyWZuQqQn6cOcAYCD0xN\u002BI3Gs10="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"95511"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022MIqZ2ZYF0vn/0ynRTyWZuQqQn6cOcAYCD0xN\u002BI3Gs10=\u0022"},{"Name":"Last-Modified","Value":"Thu, 24 Apr 2025 09:57:47 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

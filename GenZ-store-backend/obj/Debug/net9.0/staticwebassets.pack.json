@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\Beltpic.jpg",
+      "PackagePath": "staticwebassets\\Images\\Beltpic.jpg"
+    },
+    {
+      "Id": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\ClassicCoat.jpg",
+      "PackagePath": "staticwebassets\\Images\\ClassicCoat.jpg"
+    },
+    {
+      "Id": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\NikeTshirt.jpg",
+      "PackagePath": "staticwebassets\\Images\\NikeTshirt.jpg"
+    },
+    {
+      "Id": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\menshirt2.jpg",
+      "PackagePath": "staticwebassets\\Images\\menshirt2.jpg"
+    },
+    {
+      "Id": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\menshirtpic.jpg",
+      "PackagePath": "staticwebassets\\Images\\menshirtpic.jpg"
+    },
+    {
+      "Id": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\shoepic.jpg",
+      "PackagePath": "staticwebassets\\Images\\shoepic.jpg"
+    },
+    {
+      "Id": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\uspoloshirt.jpg",
+      "PackagePath": "staticwebassets\\Images\\uspoloshirt.jpg"
+    },
+    {
+      "Id": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\watch2.jpg",
+      "PackagePath": "staticwebassets\\Images\\watch2.jpg"
+    },
+    {
+      "Id": "D:\\Ecommerce-Store\\ecommerce-store\\wwwroot\\Images\\watchpic.jpg",
+      "PackagePath": "staticwebassets\\Images\\watchpic.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.ecommerce-store.props",
+      "PackagePath": "build\\ecommerce-store.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.ecommerce-store.props",
+      "PackagePath": "buildMultiTargeting\\ecommerce-store.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.ecommerce-store.props",
+      "PackagePath": "buildTransitive\\ecommerce-store.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.ecommerce-store.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.ecommerce-store.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
